@@ -1,8 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/cervical-cancer"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-This is dataset about cervical cancer occurrences. Cervical cancer is 
-one the most frequent cancer diseases that occur to women. This dataset 
-is showing some factors that might influence cervical cancer.
+Only 55 of 858 women, about one in 16, had a positive biopsy, and the Schiller test had flagged 48 of them, far more than any other screening test. The data covers patients at a hospital in Caracas, Venezuela: age, sexual history, smoking, contraception, sexually transmitted diseases and four test results. It is used to train models that predict cervical cancer risk.
 
 ## Data
 
@@ -13,7 +11,7 @@ The dataset comprises demographic information, habits, and historic medical reco
 858 patients. Several patients decided not to answer some of the questions because of 
 privacy concerns (missing values).
 
-* 835 instances
+* 858 instances
 * 36 attributes
 * Missing values: yes
 

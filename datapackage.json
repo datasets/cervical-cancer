@@ -1,6 +1,7 @@
 {
-    "title": "Cervical cancer",
     "name": "cervical-cancer",
+    "title": "Cervical cancer risk factors",
+    "description": "Only 55 of 858 women, about one in 16, had a positive biopsy, and the Schiller test had flagged 48 of them, far more than any other screening test. The data covers patients at a hospital in Caracas, Venezuela: age, sexual history, smoking, contraception, sexually transmitted diseases and four test results. It is used to train models that predict cervical cancer risk.",
     "sources": [
         {
             "title": "UCI - Cervical cancer (Risk Factors) Data Set",
@@ -207,6 +208,87 @@
                 ],
                 "missingValues": [
                     ""
+                ]
+            }
+        }
+    ],
+    "views": [
+        {
+            "name": "tests-vs-biopsy",
+            "title": "The Schiller test caught 48 of the 55 positive biopsies",
+            "description": "Of the 55 women whose biopsy found cancer or pre-cancer, how many each screening test had flagged as positive.",
+            "resourceName": "cervical-cancer",
+            "specType": "plot",
+            "spec": {
+                "height": 220,
+                "marginLeft": 150,
+                "x": {
+                    "domain": [
+                        0,
+                        60
+                    ],
+                    "label": "Positive biopsies flagged by the test",
+                    "grid": true
+                },
+                "y": {
+                    "label": null
+                },
+                "marks": [
+                    {
+                        "type": "barX",
+                        "staticData": [
+                            {
+                                "test": "Schiller test",
+                                "n": 48
+                            },
+                            {
+                                "test": "Hinselmann test",
+                                "n": 25
+                            },
+                            {
+                                "test": "Cytology (smear)",
+                                "n": 18
+                            }
+                        ],
+                        "x": "n",
+                        "y": "test",
+                        "fill": "#111827",
+                        "sort": "n"
+                    },
+                    {
+                        "type": "text",
+                        "staticData": [
+                            {
+                                "test": "Schiller test",
+                                "n": 48
+                            },
+                            {
+                                "test": "Hinselmann test",
+                                "n": 25
+                            },
+                            {
+                                "test": "Cytology (smear)",
+                                "n": 18
+                            }
+                        ],
+                        "x": "n",
+                        "y": "test",
+                        "text": "n",
+                        "textAnchor": "start",
+                        "dx": 4
+                    },
+                    {
+                        "type": "ruleX",
+                        "staticData": [
+                            {
+                                "n": 55
+                            }
+                        ],
+                        "x": "n",
+                        "stroke": "#8b929d",
+                        "strokeDasharray": "4,4",
+                        "tip": false
+                    }
                 ]
             }
         }
