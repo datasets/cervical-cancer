@@ -288,6 +288,22 @@
                         "stroke": "#8b929d",
                         "strokeDasharray": "4,4",
                         "tip": false
+                    },
+                    {
+                        "type": "text",
+                        "staticData": [
+                            {
+                                "n": 55,
+                                "test": "Schiller test",
+                                "label": "All 55"
+                            }
+                        ],
+                        "x": "n",
+                        "y": "test",
+                        "text": "label",
+                        "fontSize": 11,
+                        "textAnchor": "start",
+                        "dx": 6
                     }
                 ]
             }
