@@ -8,13 +8,6 @@
             "path": "https://archive.ics.uci.edu/dataset/383/cervical+cancer+risk+factors"
         }
     ],
-    "licences": [
-        {
-            "name": "odc-pddl",
-            "title": "Open Data Commons Public Domain Dedication and Licence (PDDL)",
-            "path": "http://opendatacommons.org/licenses/pddl/"
-        }
-    ],
     "resources": [
         {
             "path": "data/cervical-cancer.csv",
