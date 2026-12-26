@@ -4,7 +4,7 @@ Only 55 of 858 women, about one in 16, had a positive biopsy, and the Schiller t
 
 ## Data
 
-This dataset was found on UCI under the name [Cervical cancer (Risk Factors) Data Set ](https://archive.ics.uci.edu/ml/datasets/Cervical+cancer+%28Risk+Factors%29#)
+This dataset was found on UCI under the name [Cervical cancer (Risk Factors) Data Set ](https://archive.ics.uci.edu/dataset/383/cervical+cancer+risk+factors)
 
 The dataset was collected at 'Hospital Universitario de Caracas' in Caracas, Venezuela. 
 The dataset comprises demographic information, habits, and historic medical records of 
@@ -31,7 +31,5 @@ Python scripts are located in directory `scripts`
 `scripts/main.py`
 
 ## License
-Licensed under the [Public Domain Dedication and License][pddl] (assuming
-either no rights or public domain license in source data).
 
-[pddl]: http://opendatacommons.org/licenses/pddl/1.0/
+The UCI Machine Learning Repository publishes this dataset under the [Creative Commons Attribution 4.0 International licence](https://creativecommons.org/licenses/by/4.0/). Credit: Fernandes, Cardoso and Fernandes (2017), Cervical Cancer (Risk Factors), UCI Machine Learning Repository.

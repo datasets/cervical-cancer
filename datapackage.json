@@ -5,7 +5,7 @@
     "sources": [
         {
             "title": "UCI - Cervical cancer (Risk Factors) Data Set",
-            "path": "https://archive.ics.uci.edu/ml/datasets/Cervical+cancer+%28Risk+Factors%29"
+            "path": "https://archive.ics.uci.edu/dataset/383/cervical+cancer+risk+factors"
         }
     ],
     "licences": [
@@ -307,6 +307,13 @@
                     }
                 ]
             }
+        }
+    ],
+    "licenses": [
+        {
+            "name": "CC-BY-4.0",
+            "path": "https://creativecommons.org/licenses/by/4.0/",
+            "title": "Creative Commons Attribution 4.0 International"
         }
     ]
 }
